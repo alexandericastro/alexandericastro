@@ -1,8 +1,8 @@
 <div align="center">
   <img src="./hero-banner.svg" alt="Alexander Imbaquingo — Mixed-Methods UX Researcher & Behavioral Data Analyst" width="100%" />
   <br /><br />
-  <a href="https://aleximbac.github.io/">
-    <img src="https://img.shields.io/badge/Portfolio-aleximbac.github.io-1D4ED8?style=flat-square&logo=googlechrome&logoColor=white" alt="Portfolio" />
+  <a href="https://alexandericastro.github.io/">
+    <img src="https://img.shields.io/badge/Portfolio-alexandericastro.github.io-1D4ED8?style=flat-square&logo=googlechrome&logoColor=white" alt="Portfolio" />
   </a>
   <a href="https://www.linkedin.com/in/jaimealexanderimbaquingocastro/">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" />
@@ -34,22 +34,22 @@ I bridge **human behavior and network data** into product and operational decisi
 <details open>
 <summary><strong>Network Analysis &amp; Behavioral Data</strong></summary>
 
-- **Peer Emotional Support & Micro-Elites (FLACSO Ecuador):** Longitudinal graph analysis of 216,206 messages across 2,808 active users (104 weeks). Demonstrated that the top 10% everyday users deliver **70.56%** of crisis replies (83.53% horizontal non-staff peer care), cutting acute distress markers by **−49.77 pp** and doubling post-crisis retention (59.4 vs. 27.8 days). · [Explore case study →](https://aleximbac.github.io/#work)
+- **Peer Emotional Support & Micro-Elites (FLACSO Ecuador):** Longitudinal graph analysis of 216,206 messages across 2,808 active users (104 weeks). Demonstrated that the top 10% everyday users deliver **70.56%** of crisis replies (83.53% horizontal non-staff peer care), cutting acute distress markers by **−49.77 pp** and doubling post-crisis retention (59.4 vs. 27.8 days). · [Explore case study →](https://alexandericastro.github.io/#work)
 
 </details>
 
 <details open>
 <summary><strong>UX Research &amp; Product Discovery</strong></summary>
 
-- **Global EdTech Research Ops ([Oppia Foundation](https://github.com/oppia)):** Promoted from Contributor to Co-Lead of UX Research; standardized quick-start onboarding guides, structured meeting documentation, and decision-ready briefs for PM and UX Design. · [Explore case study →](https://aleximbac.github.io/#work)
-- **Offline-First Tablet POS Audit (Qhatu POS):** 43-slide B2B heuristic evaluation diagnosing offline/online sync drop-offs and designing business rules for an informal retail credit (*fiado*) module. · [Explore case study →](https://aleximbac.github.io/#work)
+- **Global EdTech Research Ops ([Oppia Foundation](https://github.com/oppia)):** Promoted from Contributor to Co-Lead of UX Research; standardized quick-start onboarding guides, structured meeting documentation, and decision-ready briefs for PM and UX Design. · [Explore case study →](https://alexandericastro.github.io/#work)
+- **Offline-First Tablet POS Audit (Qhatu POS):** 43-slide B2B heuristic evaluation diagnosing offline/online sync drop-offs and designing business rules for an informal retail credit (*fiado*) module. · [Explore case study →](https://alexandericastro.github.io/#work)
 
 </details>
 
 <details open>
 <summary><strong>Civic Tech &amp; MEAL Automation</strong></summary>
 
-- **Self-Service Routing & Offline-First ETL (Children International &amp; MIES):** Replaced manual spreadsheet bottlenecks across 17 community groups (600+ families) with a lightweight self-service routing web app, centralized Loop/Sheets tracking, and automated EXIF GPS/PDF field compliance reports—lifting indicator compliance from **30% to 65%** in 5 months. · [Explore case study →](https://aleximbac.github.io/#work)
+- **Self-Service Routing & Offline-First ETL (Children International &amp; MIES):** Replaced manual spreadsheet bottlenecks across 17 community groups (600+ families) with a lightweight self-service routing web app, centralized Loop/Sheets tracking, and automated EXIF GPS/PDF field compliance reports—lifting indicator compliance from **30% to 65%** in 5 months. · [Explore case study →](https://alexandericastro.github.io/#work)
 
 </details>
 
