@@ -1,16 +1,70 @@
-### Hi, I'm Alexander Imbaquingo 👋
-**Mixed-Methods UX Researcher & Behavioral Data Analyst** · Ecuador (Remote / Global)
+<div align="center">
+  <img src="./hero-banner.svg" alt="Alexander Imbaquingo — Mixed-Methods UX Researcher & Behavioral Data Analyst" width="100%" />
+  <br /><br />
+  <a href="https://aleximbac.github.io/">
+    <img src="https://img.shields.io/badge/PORTFOLIO-ALEXIMBAC.GITHUB.IO-1D4ED8?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" />
+  </a>
+  <a href="https://www.linkedin.com/in/jaimealexanderimbaquingocastro/">
+    <img src="https://img.shields.io/badge/LINKEDIN-CONNECT-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="https://scholar.google.com/citations?user=mNEt-mgAAAAJ&hl=es">
+    <img src="https://img.shields.io/badge/GOOGLE_SCHOLAR-PUBLICATIONS-4285F4?style=for-the-badge&logo=googlescholar&logoColor=white" alt="Google Scholar" />
+  </a>
+  <a href="mailto:alex.imba95@gmail.com">
+    <img src="https://img.shields.io/badge/EMAIL-CONTACT-111110?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+</div>
 
-I bridge human behavior and network data into product and operational decisions.
+<br />
 
-- **Currently:** Co-Lead UX Research at [Oppia Foundation](https://github.com/oppia) · Specialization in Politics, Network Analysis & Big Data at FLACSO Ecuador
-- **Background:** M.S. in Clinical Psychology (UNEMI) · Field & MEAL data systems (Children International, MIES, UNICEF UNV)
-- **Stack:** Python (`pandas`, `NetworkX`) · SQL · R · Power BI · Dynamics 365 · KoboToolbox
-- **Portfolio:** [[invalid URL]](https://aleximbac.github.io/)
+I bridge **human behavior and network data** into product and operational decisions. With a background in **Clinical Psychology (M.S.)** and **Network Analysis & Big Data (FLACSO Ecuador)**, I pair unbiased field research with Python, SQL, and R modeling to test patterns at scale.
 
-#### Selected Work
-- **Social Network Analysis (FLACSO):** Longitudinal graph analysis of 216,206 valid human messages across 104 weeks in a youth Discord community (Gini = 0.9245).
-- **UX Research Ops (Oppia Foundation):** Usability testing, cognitive load evaluation, and contributor onboarding playbooks for global open-source EdTech.
-- **Civic Tech & MEAL:** Self-service routing web app and offline-first EXIF/PDF compliance pipeline for 600+ families across 17 sectors (30% → 65% compliance lift).
+### Now
+- **Oppia Foundation:** Co-leading an international English-speaking UX Research team—usability testing for low-connectivity learners, cognitive load evaluation, and contributor onboarding playbooks.
+- **FLACSO Ecuador:** Completing my specialization thesis in Politics, Network Analysis & Big Data—modeling **216,206 valid human messages** across 104 continuous weeks in a youth Discord community.
 
-[Portfolio](https://aleximbac.github.io/) · [LinkedIn](https://www.linkedin.com/in/jaimealexanderimbaquingocastro/) · [Google Scholar](https://scholar.google.com/citations?user=mNEt-mgAAAAJ&hl=es) · `alex.imba95@gmail.com`
+### Evidence Pipeline
+
+<div align="center">
+  <img src="./research-pipeline.svg" alt="Mixed-Methods UX Research and Behavioral Data Pipeline" width="100%" />
+</div>
+
+### Selected Case Studies
+
+<details open>
+<summary><strong>Network Analysis &amp; Behavioral Data</strong></summary>
+
+- **Peer Emotional Support & Micro-Elites (FLACSO Ecuador):** Longitudinal graph analysis of 216,206 messages across 2,808 active users (104 weeks). Demonstrated that the top 10% everyday users deliver **70.56%** of crisis replies (83.53% horizontal non-staff peer care), cutting acute distress markers by **−49.77 pp** and doubling post-crisis retention (59.4 vs. 27.8 days). · [Read case study →](https://aleximbac.github.io/)
+
+</details>
+
+<details open>
+<summary><strong>UX Research &amp; Product Discovery</strong></summary>
+
+- **Global EdTech Research Ops (Oppia Foundation):** Promoted from Contributor to Co-Lead of UX Research; standardized quick-start onboarding guides, structured meeting documentation, and decision-ready briefs for PM and UX Design. · [Read case study →](https://aleximbac.github.io/)
+- **Offline-First Tablet POS Audit (Qhatu POS):** 43-slide B2B heuristic evaluation diagnosing offline/online sync drop-offs and designing business rules for an informal retail credit (*fiado*) module. · [Read case study →](https://aleximbac.github.io/)
+
+</details>
+
+<details open>
+<summary><strong>Civic Tech &amp; MEAL Automation</strong></summary>
+
+- **Self-Service Routing & Offline-First ETL (Children International &amp; MIES):** Replaced manual spreadsheet bottlenecks across 17 community groups (600+ families) with a lightweight self-service routing web app, centralized Loop/Sheets tracking, and automated EXIF GPS/PDF field compliance reports—lifting indicator compliance from **30% to 65%** in 5 months. · [Read case study →](https://aleximbac.github.io/)
+
+</details>
+
+### Experience
+
+| Role | Organization | Period |
+| :--- | :--- | :--- |
+| **Co-Lead, UX Research** (Remote · English) | [Oppia Foundation](https://github.com/oppia) | 2026 – Present |
+| **Field Officer & Operational Monitoring (MEAL)** | Children International | Dec 2025 – May 2026 |
+| **Operations Data & Field Monitoring** | MIES Ecuador | Jun 2024 – Oct 2025 |
+| **Information Management & Digital Coordination** | UNICEF Bolivia (UNV) &amp; MINTEL | 2023 – 2025 |
+
+### Tech & Research Stack
+
+`Python` · `pandas` · `NetworkX` · `SQL` · `R` · `Power BI` · `Dynamics 365` · `KoboToolbox` · `Usability Testing` · `Mixed-Methods Discovery` · `Heuristic Evaluation`
+
+---
+<sub>Languages: Spanish (native) · English (daily professional collaboration) · Academic publications indexed under **Jaime Alexander Imbaquingo Castro**</sub>

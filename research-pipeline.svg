@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 220" width="900" height="220" role="img" aria-label="Mixed-Methods UX Research and Behavioral Data Workflow">
+  <defs>
+    <linearGradient id="pbg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0D1117"/>
+      <stop offset="100%" stop-color="#111827"/>
+    </linearGradient>
+    <style>
+      .hdr { font: 600 11.5px 'JetBrains Mono', ui-monospace, monospace; fill: #94A3B8; letter-spacing: 1.6px; }
+      .ctitle { font: 700 14px 'Plus Jakarta Sans', -apple-system, sans-serif; fill: #F8FAFC; }
+      .cdesc { font: 400 11.5px 'Inter', -apple-system, sans-serif; fill: #94A3B8; }
+      .ctag { font: 500 10.5px 'JetBrains Mono', ui-monospace, monospace; }
+      .arrow { stroke: #3B82F6; stroke-width: 1.8; stroke-dasharray: 5 5; fill: none; animation: dash 7s linear infinite; }
+      .arrow2 { stroke: #14B8A6; stroke-width: 1.8; stroke-dasharray: 5 5; fill: none; animation: dash 7s linear infinite; }
+      @keyframes dash { from { stroke-dashoffset: 30; } to { stroke-dashoffset: 0; } }
+    </style>
+  </defs>
+
+  <rect width="900" height="220" rx="16" fill="url(#pbg)" stroke="#1E293B" stroke-width="1.5"/>
+  <text x="36" y="34" class="hdr">HOW I WORK · MIXED-METHODS EVIDENCE PIPELINE</text>
+
+  <!-- Stage 1: Qualitative & Field -->
+  <rect x="36" y="54" width="240" height="132" rx="12" fill="#0F172A" stroke="#1E3A8A" stroke-width="1.4"/>
+  <text x="54" y="78" class="ctag" fill="#60A5FA">01 · DISCOVERY &amp; FIELD</text>
+  <text x="54" y="102" class="ctitle">Human Context</text>
+  <text x="54" y="124" class="cdesc">Unbiased interviews, usability</text>
+  <text x="54" y="141" class="cdesc">testing &amp; rural field inquiry.</text>
+  <text x="54" y="170" class="ctag" fill="#94A3B8">Usability · HCI · Clinical Psych</text>
+
+  <!-- Connector 1 -> 2 -->
+  <path d="M 276 120 L 328 120" class="arrow"/>
+  <polygon points="326,115 334,120 326,125" fill="#3B82F6"/>
+
+  <!-- Stage 2: Quantitative & Network Modeling -->
+  <rect x="334" y="54" width="240" height="132" rx="12" fill="#0F172A" stroke="#115E59" stroke-width="1.4"/>
+  <text x="352" y="78" class="ctag" fill="#2DD4BF">02 · BEHAVIORAL DATA</text>
+  <text x="352" y="102" class="ctitle">Network &amp; ETL Models</text>
+  <text x="352" y="124" class="cdesc">Graph analysis, longitudinal</text>
+  <text x="352" y="141" class="cdesc">traces &amp; offline-first pipelines.</text>
+  <text x="352" y="170" class="ctag" fill="#94A3B8">Python · NetworkX · SQL · R</text>
+
+  <!-- Connector 2 -> 3 -->
+  <path d="M 574 120 L 626 120" class="arrow2"/>
+  <polygon points="624,115 632,120 624,125" fill="#14B8A6"/>
+
+  <!-- Stage 3: Decisions & Shipping -->
+  <rect x="632" y="54" width="232" height="132" rx="12" fill="#0F172A" stroke="#92400E" stroke-width="1.4"/>
+  <text x="650" y="78" class="ctag" fill="#FBBF24">03 · PRODUCT IMPACT</text>
+  <text x="650" y="102" class="ctitle">Decision-Ready Ops</text>
+  <text x="650" y="124" class="cdesc">Concise PM/UXD briefs, playbooks</text>
+  <text x="650" y="141" class="cdesc">&amp; self-service field web tools.</text>
+  <text x="650" y="170" class="ctag" fill="#94A3B8">Power BI · Loop · Web Apps</text>
+</svg>
