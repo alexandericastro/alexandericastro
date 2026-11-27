@@ -7,7 +7,7 @@
   <a href="https://www.linkedin.com/in/jaimealexanderimbaquingocastro/">
     <img src="https://img.shields.io/badge/LINKEDIN-CONNECT-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
-  <a href="https://scholar.google.com/citations?user=mNEt-mgAAAAJ&hl=es">
+  <a href="https://scholar.google.com/citations?user=mNEt-mgAAAAJ">
     <img src="https://img.shields.io/badge/GOOGLE_SCHOLAR-PUBLICATIONS-4285F4?style=for-the-badge&logo=googlescholar&logoColor=white" alt="Google Scholar" />
   </a>
   <a href="mailto:alex.imba95@gmail.com">
@@ -34,22 +34,22 @@ I bridge **human behavior and network data** into product and operational decisi
 <details open>
 <summary><strong>Network Analysis &amp; Behavioral Data</strong></summary>
 
-- **Peer Emotional Support & Micro-Elites (FLACSO Ecuador):** Longitudinal graph analysis of 216,206 messages across 2,808 active users (104 weeks). Demonstrated that the top 10% everyday users deliver **70.56%** of crisis replies (83.53% horizontal non-staff peer care), cutting acute distress markers by **−49.77 pp** and doubling post-crisis retention (59.4 vs. 27.8 days). · [Read case study →](https://aleximbac.github.io/)
+- **Peer Emotional Support & Micro-Elites (FLACSO Ecuador):** Longitudinal graph analysis of 216,206 messages across 2,808 active users (104 weeks). Demonstrated that the top 10% everyday users deliver **70.56%** of crisis replies (83.53% horizontal non-staff peer care), cutting acute distress markers by **−49.77 pp** and doubling post-crisis retention (59.4 vs. 27.8 days). · [Explore case study →](https://aleximbac.github.io/#work)
 
 </details>
 
 <details open>
 <summary><strong>UX Research &amp; Product Discovery</strong></summary>
 
-- **Global EdTech Research Ops (Oppia Foundation):** Promoted from Contributor to Co-Lead of UX Research; standardized quick-start onboarding guides, structured meeting documentation, and decision-ready briefs for PM and UX Design. · [Read case study →](https://aleximbac.github.io/)
-- **Offline-First Tablet POS Audit (Qhatu POS):** 43-slide B2B heuristic evaluation diagnosing offline/online sync drop-offs and designing business rules for an informal retail credit (*fiado*) module. · [Read case study →](https://aleximbac.github.io/)
+- **Global EdTech Research Ops ([Oppia Foundation](https://github.com/oppia)):** Promoted from Contributor to Co-Lead of UX Research; standardized quick-start onboarding guides, structured meeting documentation, and decision-ready briefs for PM and UX Design. · [Explore case study →](https://aleximbac.github.io/#work)
+- **Offline-First Tablet POS Audit (Qhatu POS):** 43-slide B2B heuristic evaluation diagnosing offline/online sync drop-offs and designing business rules for an informal retail credit (*fiado*) module. · [Explore case study →](https://aleximbac.github.io/#work)
 
 </details>
 
 <details open>
 <summary><strong>Civic Tech &amp; MEAL Automation</strong></summary>
 
-- **Self-Service Routing & Offline-First ETL (Children International &amp; MIES):** Replaced manual spreadsheet bottlenecks across 17 community groups (600+ families) with a lightweight self-service routing web app, centralized Loop/Sheets tracking, and automated EXIF GPS/PDF field compliance reports—lifting indicator compliance from **30% to 65%** in 5 months. · [Read case study →](https://aleximbac.github.io/)
+- **Self-Service Routing & Offline-First ETL (Children International &amp; MIES):** Replaced manual spreadsheet bottlenecks across 17 community groups (600+ families) with a lightweight self-service routing web app, centralized Loop/Sheets tracking, and automated EXIF GPS/PDF field compliance reports—lifting indicator compliance from **30% to 65%** in 5 months. · [Explore case study →](https://aleximbac.github.io/#work)
 
 </details>
 
@@ -64,7 +64,28 @@ I bridge **human behavior and network data** into product and operational decisi
 
 ### Tech & Research Stack
 
-`Python` · `pandas` · `NetworkX` · `SQL` · `R` · `Power BI` · `Dynamics 365` · `KoboToolbox` · `Usability Testing` · `Mixed-Methods Discovery` · `Heuristic Evaluation`
+<p align="left">
+  <strong>Data Modeling & Computational Analysis:</strong><br />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white" alt="pandas" />
+  <img src="https://img.shields.io/badge/NetworkX-00599C?style=flat-square" alt="NetworkX" />
+  <img src="https://img.shields.io/badge/R-276DC3?style=flat-square&logo=r&logoColor=white" alt="R" />
+  <img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white" alt="SQL" />
+  <img src="https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black" alt="Power BI" />
+</p>
+
+<p align="left">
+  <strong>ResearchOps & Field Infrastructure:</strong><br />
+  <img src="https://img.shields.io/badge/KoboToolbox-008080?style=flat-square" alt="KoboToolbox" />
+  <img src="https://img.shields.io/badge/Microsoft_Dynamics_365-002050?style=flat-square&logo=microsoft&logoColor=white" alt="Dynamics 365" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git" />
+  <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" />
+</p>
+
+<p align="left">
+  <strong>Mixed-Methods UX & Behavioral Research:</strong><br />
+  <code>Mixed-Methods Discovery</code> · <code>Cognitive Load Evaluation</code> · <code>Low-Bandwidth Usability Testing</code> · <code>Heuristic Evaluation</code> · <code>Social Network Analysis (SNA)</code> · <code>Behavioral Data Mining</code>
+</p>
 
 ---
 <sub>Languages: Spanish (native) · English (daily professional collaboration) · Academic publications indexed under **Jaime Alexander Imbaquingo Castro**</sub>
