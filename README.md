@@ -2,16 +2,16 @@
   <img src="./hero-banner.svg" alt="Alexander Imbaquingo — Mixed-Methods UX Researcher & Behavioral Data Analyst" width="100%" />
   <br /><br />
   <a href="https://aleximbac.github.io/">
-    <img src="https://img.shields.io/badge/PORTFOLIO-ALEXIMBAC.GITHUB.IO-1D4ED8?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" />
+    <img src="https://img.shields.io/badge/Portfolio-aleximbac.github.io-1D4ED8?style=flat-square&logo=googlechrome&logoColor=white" alt="Portfolio" />
   </a>
   <a href="https://www.linkedin.com/in/jaimealexanderimbaquingocastro/">
-    <img src="https://img.shields.io/badge/LINKEDIN-CONNECT-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
   <a href="https://scholar.google.com/citations?user=mNEt-mgAAAAJ">
-    <img src="https://img.shields.io/badge/GOOGLE_SCHOLAR-PUBLICATIONS-4285F4?style=for-the-badge&logo=googlescholar&logoColor=white" alt="Google Scholar" />
+    <img src="https://img.shields.io/badge/Google_Scholar-Citations_%26_Papers-4285F4?style=flat-square&logo=google-scholar&logoColor=white" alt="Google Scholar" />
   </a>
   <a href="mailto:alex.imba95@gmail.com">
-    <img src="https://img.shields.io/badge/EMAIL-CONTACT-111110?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+    <img src="https://img.shields.io/badge/Email-alex.imba95%40gmail.com-111110?style=flat-square&logo=gmail&logoColor=white" alt="Email" />
   </a>
 </div>
 
