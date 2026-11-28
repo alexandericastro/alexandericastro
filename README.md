@@ -10,6 +10,12 @@
   <a href="https://scholar.google.com/citations?user=mNEt-mgAAAAJ">
     <img src="https://img.shields.io/badge/Google_Scholar-Citations_%26_Papers-4285F4?style=flat-square&logo=google-scholar&logoColor=white" alt="Google Scholar" />
   </a>
+  <a href="https://orcid.org/0009-0001-3526-946X">
+    <img src="https://img.shields.io/badge/ORCID-0009--0001--3526--946X-A6CE39?style=flat-square&logo=orcid&logoColor=white" alt="ORCID" />
+  </a>
+  <a href="https://doi.org/10.5281/zenodo.24615509">
+    <img src="https://img.shields.io/badge/Zenodo_DOI-10.5281%2Fzenodo.24615509-024dad?style=flat-square&logo=zenodo&logoColor=white" alt="Zenodo DOI" />
+  </a>
   <a href="mailto:alex.imba95@gmail.com">
     <img src="https://img.shields.io/badge/Email-alex.imba95%40gmail.com-111110?style=flat-square&logo=gmail&logoColor=white" alt="Email" />
   </a>
@@ -34,7 +40,14 @@ I bridge **human behavior and network data** into product and operational decisi
 <details open>
 <summary><strong>Network Analysis &amp; Behavioral Data</strong></summary>
 
-- **Peer Emotional Support & Micro-Elites (FLACSO Ecuador):** Longitudinal graph analysis of 216,206 messages across 2,808 active users (104 weeks). Demonstrated that the top 10% everyday users deliver **70.56%** of crisis replies (83.53% horizontal non-staff peer care), cutting acute distress markers by **−49.77 pp** and doubling post-crisis retention (59.4 vs. 27.8 days). · [Explore case study →](https://alexandericastro.github.io/#work)
+- **Peer Emotional Support & Micro-Elites (FLACSO Ecuador):** Longitudinal graph analysis of 216,206 messages across 2,808 active users (104 weeks). Demonstrated that the top 10% everyday users deliver **70.56%** of crisis replies (83.53% horizontal non-staff peer care), cutting acute distress markers by **−49.77 pp** and doubling post-crisis retention (59.4 vs. 27.8 days). · [Replication Repo →](https://github.com/alexandericastro/flacso-discord-network-analysis) · [Explore case study →](https://alexandericastro.github.io/#work)
+
+</details>
+
+<details open>
+<summary><strong>Psychometrics, Behavioral Modeling &amp; Open Science</strong></summary>
+
+- **Big Five Personality &amp; Anxiety in Online Higher Education (CERN Zenodo / UTN):** Mixed-methods empirical study ($N = 277$) examining personality trait mediation, age effects, and social desirability bias in native online students. Features an open anonymized dataset (`EST_001`–`EST_277`), psychometric replication scripts in Python, and full CERN DOI archival. · [Zenodo DOI: 10.5281/zenodo.24615509](https://doi.org/10.5281/zenodo.24615509) · [Replication Repo →](https://github.com/alexandericastro/utn-bfq-anxiety-study)
 
 </details>
 
