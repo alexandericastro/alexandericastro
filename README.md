@@ -13,8 +13,8 @@
   <a href="https://orcid.org/0009-0001-3526-946X">
     <img src="https://img.shields.io/badge/ORCID-0009--0001--3526--946X-A6CE39?style=flat-square&logo=orcid&logoColor=white" alt="ORCID" />
   </a>
-  <a href="https://doi.org/10.5281/zenodo.24615509">
-    <img src="https://img.shields.io/badge/Zenodo_DOI-10.5281%2Fzenodo.24615509-024dad?style=flat-square&logo=zenodo&logoColor=white" alt="Zenodo DOI" />
+  <a href="https://doi.org/10.5281/zenodo.24615508">
+    <img src="https://img.shields.io/badge/Zenodo_DOI-10.5281%2Fzenodo.24615508-024dad?style=flat-square&logo=zenodo&logoColor=white" alt="Zenodo DOI" />
   </a>
   <a href="mailto:alex.imba95@gmail.com">
     <img src="https://img.shields.io/badge/Email-alex.imba95%40gmail.com-111110?style=flat-square&logo=gmail&logoColor=white" alt="Email" />
@@ -23,7 +23,9 @@
 
 <br />
 
-I bridge **human behavior and network data** into product and operational decisions. With a background in **Clinical Psychology (M.S.)** and **Network Analysis & Big Data (FLACSO Ecuador)**, I pair unbiased field research with Python, SQL, and R modeling to test patterns at scale.
+### Alexander Imbaquingo (Jaime Alexander Imbaquingo Castro)
+
+I bridge **human behavior and network data** into product and operational decisions. With a background in **Psychology (UTN)**, **Clinical Psychology (M.S., UNEMI)**, and **Network Analysis & Big Data (FLACSO Ecuador)**, I pair unbiased UX research with Python, SQL, and R modeling to test patterns at scale. Official portfolio: [**alexandericastro.github.io**](https://alexandericastro.github.io/).
 
 ### Now
 - **Oppia Foundation:** Co-leading an international English-speaking UX Research team—usability testing for low-connectivity learners, cognitive load evaluation, and contributor onboarding playbooks.
