@@ -73,15 +73,15 @@
     <circle cx="735" cy="188" r="7.5" fill="#60A5FA" class="pulse"/>
     <circle cx="615" cy="172" r="6.5" fill="#818CF8"/>
 
-    <!-- Core micro-elite hub -->
+    <!-- Central analytical hub -->
     <circle cx="695" cy="115" r="24" fill="#2563EB" opacity="0.16" class="pulse"/>
     <circle cx="695" cy="115" r="13" fill="#2563EB" stroke="#93C5FD" stroke-width="2"/>
 
     <!-- Minimal floating metric tags -->
     <rect x="748" y="24" width="114" height="22" rx="6" fill="#0F172A" stroke="#1E3A8A" stroke-width="1"/>
-    <text x="805" y="39" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="10.5" fill="#93C5FD">216k messages</text>
+    <text x="805" y="39" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="10.5" fill="#93C5FD">N = 277 · FAIR</text>
 
     <rect x="546" y="196" width="116" height="22" rx="6" fill="#0F172A" stroke="#115E59" stroke-width="1"/>
-    <text x="604" y="211" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="10.5" fill="#5EEAD4">Gini = 0.9245</text>
+    <text x="604" y="211" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="10.5" fill="#5EEAD4">R² = 44.7% BFQ</text>
   </g>
 </svg>
