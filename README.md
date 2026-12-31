@@ -4,6 +4,12 @@
   <a href="https://alexandericastro.github.io/">
     <img src="https://img.shields.io/badge/Website-alexandericastro.github.io-1D4ED8?style=flat-square&logo=googlechrome&logoColor=white" alt="Website" />
   </a>
+  <a href="https://alexandericastro.github.io/historia/">
+    <img src="https://img.shields.io/badge/Historia-Archivo_2020_a_2026-183E56?style=flat-square&logo=readthedocs&logoColor=white" alt="Historia" />
+  </a>
+  <a href="https://somosbivec.com/">
+    <img src="https://img.shields.io/badge/BIVEC_Open_Lab-somosbivec.com-1B5E44?style=flat-square&logo=openaccess&logoColor=white" alt="BIVEC Open Lab" />
+  </a>
   <a href="https://www.linkedin.com/in/jaimealexanderimbaquingocastro/">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
@@ -25,11 +31,11 @@
 
 ### Alexander Imbaquingo (Jaime Alexander Imbaquingo Castro)
 
-I turn **human behavior, psychometrics, and field data** into measurable product decisions, MEAL systems, and reproducible open science. Trained in **Psychology (UTN, 2022)**, **M.S. Clinical Psychology (UNEMI, 2026)**, and **Politics, Network Analysis & Big Data (FLACSO Ecuador, in progress)**. Official hub: [**alexandericastro.github.io**](https://alexandericastro.github.io/).
+I turn **human behavior, open psychometrics, and field data** into measurable product decisions, MEAL systems, and reproducible open science. Trained in **Psychology (UTN, 2022)**, **M.S. Clinical Psychology (UNEMI, 2026)**, and **Politics, Network Analysis & Big Data (FLACSO Ecuador, 2025–2026)**. Official hub: [**alexandericastro.github.io**](https://alexandericastro.github.io/) · Author archive: [**Historia (2020 a 2026)**](https://alexandericastro.github.io/historia/).
 
 ### Now
-- **Oppia Foundation:** Co-leading an international English-speaking UX Research team—usability testing for low-connectivity learners, cognitive load evaluation, and contributor onboarding playbooks.
-- **Open Science & FAIR Data:** Maintaining reproducible psychometric pipelines in Python/R (`CC BY 4.0`, MLCommons Croissant 1.0, RO-Crate 1.2) and completing graduate training at **FLACSO Ecuador**.
+- **BIVEC Open Lab ([somosbivec.com](https://somosbivec.com/)):** Founder and maintainer of an independent four-language open-science infrastructure in psychometrics, browser-local biostatistics (`0 PII`), deterministic Python/MCP package [`bivec-psychometrics`](https://pypi.org/project/bivec-psychometrics/) v1.2.1 (HL7 FHIR R4 & LOINC), Hugging Face Croissant 1.0 Hispanic norms (`N = 275,908`), and the **BIVEC-PSY v1.0** mental-health AI safety standard across 22 jurisdictions.
+- **Open Science & Digital Networks:** Maintaining reproducible psychometric pipelines in Python/R (`CC BY 4.0`, MLCommons Croissant 1.0, RO-Crate 1.2) and institutional deposit of my **FLACSO Ecuador** thesis (defended Dec 2026) documenting **subsidio relacional intercapa** across 153,030 locally processed adult messages.
 
 ### Evidence Pipeline
 
@@ -50,7 +56,7 @@ I turn **human behavior, psychometrics, and field data** into measurable product
 <details open>
 <summary><strong>UX Research &amp; Product Discovery</strong></summary>
 
-- **Global EdTech ResearchOps ([Oppia Foundation](https://github.com/oppia)):** Promoted from UX Researcher to Co-Lead of UX Research; standardized quick-start contributor onboarding guides, structured documentation, and decision-ready briefs for PM and UX Design. · [Portfolio &amp; CV →](https://alexandericastro.github.io/portafolio/#h-casos)
+- **Global EdTech ResearchOps ([Oppia Foundation](https://github.com/oppia), Sep–Dec 2026):** Former volunteer Co-Lead of UX Research (promoted from UX Researcher; volunteer cycle concluded Dec 2026); standardized quick-start contributor onboarding guides, structured documentation, and decision-ready briefs for PM and UX Design. · [Case Study →](https://alexandericastro.github.io/portafolio/oppia-ux-research/)
 - **Offline-First B2B POS Audit (Qhatu POS · Dablab S.A.S.):** 43-slide independent heuristic evaluation (selected by the product team) diagnosing offline/online sync drop-offs, barcode scanner UAT issues, and business rules for an informal credit (*fiado*) module. · [43-Slide Canva Deck ↗](https://www.canva.com/design/DAGoA9f3bHM/dKjrFsTpRoSREOQhvMzk5g/view)
 
 </details>
@@ -66,7 +72,8 @@ I turn **human behavior, psychometrics, and field data** into measurable product
 
 | Role | Organization | Period |
 | :--- | :--- | :--- |
-| **Co-Lead, UX Research** (Remote · English) | [Oppia Foundation](https://github.com/oppia) | Sep 2026 – Present |
+| **Founder &amp; Maintainer** (Open Psychometrics &amp; AI Safety) | [BIVEC Open Lab](https://somosbivec.com/) | 2026 – Present |
+| **Volunteer Co-Lead, UX Research** (Remote · English) | [Oppia Foundation](https://github.com/oppia) | Sep – Dec 2026 |
 | **AI Evaluation (RLHF) &amp; Consumer Insights** | Scale AI (Outlier) &amp; Generous Brands | 2026 · Remote |
 | **Field Officer, Monitoring &amp; Information Management (MEAL)** | Children International (610 youth/families) | Dec 2025 – May 2026 |
 | **Protection Cluster Information Management (UNV)** | UNICEF Bolivia ("Familia Segura") | Oct – Dec 2025 |
